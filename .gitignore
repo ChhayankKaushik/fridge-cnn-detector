@@ -1,0 +1,12 @@
+# dataset
+train/
+valid/
+test/
+*.zip
+
+# saved models
+*.pt
+
+# Python clutter
+__pycache__/
+.venv/
